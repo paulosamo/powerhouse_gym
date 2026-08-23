@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout | APEX Fitness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+</head>
+<body>
+  <header class="header scrolled" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">APEX</span>
+      </a>
+      <div class="nav-actions">
+        <a href="index.html#pricing" class="btn btn-ghost btn-sm">← Change plan</a>
+        <a href="login.html" class="btn btn-ghost btn-sm" id="navAuthLink">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="page-main">
+    <div class="container">
+      <div class="page-hero" style="padding-bottom: 1rem">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a> · <a href="index.html#pricing">Pricing</a> · <span>Checkout</span>
+        </div>
+        <h1 class="page-title">Secure checkout</h1>
+        <p class="page-lead">7-day free trial included. Cancel anytime. Demo payments — no real charges.</p>
+      </div>
+
+      <div class="checkout-layout" id="checkoutLayout">
+        <div class="checkout-form-card">
+          <h2>💳 Payment details</h2>
+          <div class="pay-methods" id="payMethods">
+            <button type="button" class="pay-method active" data-method="card">Card</button>
+            <button type="button" class="pay-method" data-method="paypal">PayPal</button>
+            <button type="button" class="pay-method" data-method="apple">Apple Pay</button>
+          </div>
+          <div class="card-icons">
+            <span class="card-icon">VISA</span>
+            <span class="card-icon">MC</span>
+            <span class="card-icon">AMEX</span>
+            <span class="card-icon">DISC</span>
+          </div>
+
+          <form class="checkout-form" id="checkoutForm">
+            <label>Full name
+              <input type="text" id="payName" required placeholder="Name on card" autocomplete="cc-name" />
+            </label>
+            <label>Email
+              <input type="email" id="payEmail" required placeholder="you@email.com" autocomplete="email" />
+            </label>
+            <div id="cardFields">
+              <label>Card number
+                <input type="text" id="payCard" required placeholder="4242 4242 4242 4242" inputmode="numeric" autocomplete="cc-number" maxlength="19" />
+              </label>
+              <div class="card-row">
+                <label>Expiry
+                  <input type="text" id="payExp" required placeholder="MM/YY" autocomplete="cc-exp" maxlength="5" />
+                </label>
+                <label>CVC
+                  <input type="text" id="payCvc" required placeholder="123" inputmode="numeric" autocomplete="cc-csc" maxlength="4" />
+                </label>
+              </div>
+            </div>
+            <label>
+              Billing country
+              <select id="payCountry">
+                <option>United States</option>
+                <option>Canada</option>
+                <option>United Kingdom</option>
+                <option>Kenya</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label style="flex-direction:row;align-items:center;gap:0.5rem;color:var(--text-muted)">
+              <input type="checkbox" id="payTerms" required style="width:auto" />
+              I agree to the membership terms &amp; privacy policy
+            </label>
+            <div class="secure-badge">🔒 256-bit SSL · Demo mode (no real charge)</div>
+            <button type="submit" class="btn btn-primary btn-lg" style="width:100%" id="payBtn">
+              Start free trial — $0 today
+            </button>
+          </form>
+
+          <div class="pay-processing" id="payProcessing">
+            <div class="spinner"></div>
+            <p>Processing secure payment…</p>
+          </div>
+        </div>
+
+        <aside class="checkout-summary">
+          <h2>Order summary</h2>
+          <div class="summary-plan">
+            <img id="planImg" src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=200&q=80" alt="APEX gym" width="72" height="72" />
+            <div>
+              <h3 id="planName">Athlete</h3>
+              <p id="planBilling">Billed monthly · Cancel anytime</p>
+            </div>
+          </div>
+          <div class="trial-note">✓ 7-day free trial — first charge after trial ends</div>
+          <div class="summary-lines">
+            <div class="summary-line"><span>Membership</span><span id="linePrice">$79.00</span></div>
+            <div class="summary-line"><span>Trial discount</span><span style="color:var(--success)">−$79.00</span></div>
+            <div class="summary-line"><span>Tax</span><span>$0.00</span></div>
+            <div class="summary-line total"><span>Due today</span><span>$0</span></div>
+          </div>
+          <p style="font-size:0.85rem;color:var(--text-dim)">
+            After trial: <strong id="afterTrial">$79/mo</strong>. Switch or cancel from your dashboard anytime.
+          </p>
+          <div style="margin-top:1.25rem">
+            <label style="font-size:0.85rem;color:var(--text-muted);display:flex;flex-direction:column;gap:0.35rem">
+              Billing cycle
+              <select id="billingSelect">
+                <option value="monthly">Monthly</option>
+                <option value="yearly">Yearly (−20%)</option>
+              </select>
+            </label>
+          </div>
+        </aside>
+      </div>
+
+      <div class="success-box" id="successBox" hidden>
+        <div class="check">✓</div>
+        <h2 class="page-title" style="font-size:2.5rem">You're in!</h2>
+        <p class="page-lead" style="margin:0 auto 1.5rem">
+          Welcome to APEX. Your <strong id="successPlan">Athlete</strong> membership is active.
+          Head to your dashboard to book classes and track progress.
+        </p>
+        <div style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap">
+          <a href="dashboard/" class="btn btn-primary btn-lg">Open dashboard</a>
+          <a href="index.html#schedule" class="btn btn-outline btn-lg">Book a class</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/auth.js"></script>
+  <script src="js/checkout.js"></script>
+</body>
+</html>

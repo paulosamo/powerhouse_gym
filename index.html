@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="APEX Fitness — Premium gym, elite coaching, and transformative training. Forge your strongest self." />
+  <title>APEX Fitness | Forge Your Peak</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="stylesheet" href="css/pages.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+  <!-- Cursor glow -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">APEX</div>
+      <div class="preloader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">APEX</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#programs" class="nav-link" data-section="programs">Programs</a></li>
+        <li><a href="#schedule" class="nav-link" data-section="schedule">Classes</a></li>
+        <li><a href="#trainers" class="nav-link" data-section="trainers">Trainers</a></li>
+        <li><a href="#pricing" class="nav-link" data-section="pricing">Pricing</a></li>
+        <li><a href="blog/" class="nav-link">Blog</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-ghost btn-sm" id="navAuthLink">Login</a>
+        <a href="#pricing" class="btn btn-primary btn-sm">Join Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <div class="hero-photo-bg">
+          <img
+            src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80"
+            alt="APEX training floor with free weights"
+            width="1920"
+            height="1080"
+            fetchpriority="high"
+          />
+        </div>
+        <div class="hero-gradient"></div>
+        <div class="hero-grid"></div>
+        <div class="hero-orbs">
+          <div class="orb orb-1"></div>
+          <div class="orb orb-2"></div>
+          <div class="orb orb-3"></div>
+        </div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-dot"></span>
+          Now open 24/7 — Free trial week
+        </div>
+        <h1 class="hero-title reveal">
+          <span class="line">FORGE YOUR</span>
+          <span class="line accent">STRONGEST SELF</span>
+        </h1>
+        <p class="hero-sub reveal">
+          Elite coaching. World-class equipment. A community that pushes you past every limit.
+          This is where ordinary ends.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="#pricing" class="btn btn-primary btn-lg">
+            Start Free Trial
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <button class="btn btn-outline btn-lg" id="playTour">
+            <span class="play-icon">▶</span> Virtual Tour
+          </button>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat">
+            <span class="stat-num" data-count="12000">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Members</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="48">0</span>
+            <span class="stat-label">Elite Trainers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="150">0</span><span class="stat-suffix">+</span>
+            <span class="stat-label">Weekly Classes</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num" data-count="98">0</span><span class="stat-suffix">%</span>
+            <span class="stat-label">Satisfaction</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>STRENGTH</span><span>•</span><span>CARDIO</span><span>•</span><span>HIIT</span><span>•</span>
+        <span>YOGA</span><span>•</span><span>CROSSFIT</span><span>•</span><span>BOXING</span><span>•</span>
+        <span>NUTRITION</span><span>•</span><span>RECOVERY</span><span>•</span><span>MOBILITY</span><span>•</span>
+        <span>STRENGTH</span><span>•</span><span>CARDIO</span><span>•</span><span>HIIT</span><span>•</span>
+        <span>YOGA</span><span>•</span><span>CROSSFIT</span><span>•</span><span>BOXING</span><span>•</span>
+        <span>NUTRITION</span><span>•</span><span>RECOVERY</span><span>•</span><span>MOBILITY</span><span>•</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-visual reveal">
+            <div class="about-card-stack">
+              <div class="about-img about-img-main">
+                <img
+                  class="photo"
+                  src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80"
+                  alt="Member training with barbell in modern gym"
+                  width="900"
+                  height="1125"
+                  loading="lazy"
+                />
+              </div>
+              <div class="about-float card-float-1">
+                <strong>+40%</strong>
+                <span>Avg. strength gains in 90 days</span>
+              </div>
+              <div class="about-float card-float-2">
+                <div class="mini-avatar">JM</div>
+                <div>
+                  <strong>Just joined</strong>
+                  <span>Marcus — 2 min ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-text">
+            <span class="section-tag reveal">Why APEX</span>
+            <h2 class="section-title reveal">Not just a gym.<br /><em>A performance system.</em></h2>
+            <p class="section-desc reveal">
+              APEX combines cutting-edge equipment, science-backed programming, and coaches who care about your results —
+              not just your membership fee. Every session is designed to move you forward.
+            </p>
+            <div class="feature-list">
+              <div class="feature-item reveal">
+                <div class="feature-icon">🔥</div>
+                <div>
+                  <h4>Results-First Training</h4>
+                  <p>Periodized programs that adapt as you grow stronger.</p>
+                </div>
+              </div>
+              <div class="feature-item reveal">
+                <div class="feature-icon">🧬</div>
+                <div>
+                  <h4>Recovery Science</h4>
+                  <p>Sauna, cold plunge, mobility labs, and sleep coaching.</p>
+                </div>
+              </div>
+              <div class="feature-item reveal">
+                <div class="feature-icon">🤝</div>
+                <div>
+                  <h4>Unreal Community</h4>
+                  <p>Accountability partners, challenges, and events every week.</p>
+                </div>
+              </div>
+            </div>
+            <a href="#programs" class="btn btn-primary reveal">Explore Programs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS -->
+    <section class="section programs" id="programs">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag reveal">Programs</span>
+          <h2 class="section-title reveal">Train with purpose</h2>
+          <p class="section-desc reveal">Pick a path — or mix them. Every program is coached, tracked, and built to deliver.</p>
+        </div>
+        <div class="programs-grid">
+          <article class="program-card reveal" data-tilt>
+            <div class="program-thumb">
+              <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=600&q=80" alt="Strength training" loading="lazy" width="600" height="400" />
+            </div>
+            <div class="program-icon">💪</div>
+            <h3>Strength Forge</h3>
+            <p>Progressive overload, compound lifts, and powerbuilding for serious gains.</p>
+            <ul>
+              <li>5x / week templates</li>
+              <li>1:1 form checks</li>
+              <li>PR tracking</li>
+            </ul>
+            <button class="btn btn-ghost btn-sm program-cta" data-program="Strength Forge">Learn more →</button>
+          </article>
+          <article class="program-card featured reveal" data-tilt>
+            <div class="program-badge">Most Popular</div>
+            <div class="program-thumb">
+              <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=600&q=80" alt="HIIT class" loading="lazy" width="600" height="400" />
+            </div>
+            <div class="program-icon">⚡</div>
+            <h3>HIIT Inferno</h3>
+            <p>Metabolic conditioning that torch fat and build athletic endurance.</p>
+            <ul>
+              <li>45-min classes</li>
+              <li>Heart-rate zones</li>
+              <li>Team energy</li>
+            </ul>
+            <button class="btn btn-primary btn-sm program-cta" data-program="HIIT Inferno">Learn more →</button>
+          </article>
+          <article class="program-card reveal" data-tilt>
+            <div class="program-thumb">
+              <img src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=600&q=80" alt="Boxing training" loading="lazy" width="600" height="400" />
+            </div>
+            <div class="program-icon">🥊</div>
+            <h3>Combat Lab</h3>
+            <p>Boxing, kickboxing, and functional combat conditioning.</p>
+            <ul>
+              <li>Bag work & sparring</li>
+              <li>Footwork drills</li>
+              <li>Pro coaches</li>
+            </ul>
+            <button class="btn btn-ghost btn-sm program-cta" data-program="Combat Lab">Learn more →</button>
+          </article>
+          <article class="program-card reveal" data-tilt>
+            <div class="program-thumb">
+              <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=600&q=80" alt="Yoga and mobility" loading="lazy" width="600" height="400" />
+            </div>
+            <div class="program-icon">🧘</div>
+            <h3>Mobility & Flow</h3>
+            <p>Yoga, mobility, and breathwork to recover faster and move better.</p>
+            <ul>
+              <li>Morning & evening</li>
+              <li>All levels welcome</li>
+              <li>Stress reset</li>
+            </ul>
+            <button class="btn btn-ghost btn-sm program-cta" data-program="Mobility & Flow">Learn more →</button>
+          </article>
+          <article class="program-card reveal" data-tilt>
+            <div class="program-thumb">
+              <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=600&q=80" alt="Running endurance" loading="lazy" width="600" height="400" />
+            </div>
+            <div class="program-icon">🏃</div>
+            <h3>Endurance Engine</h3>
+            <p>Running, rowing, and cycling programs for race-day readiness.</p>
+            <ul>
+              <li>Zone 2 focus</li>
+              <li>VO2 max blocks</li>
+              <li>Race prep</li>
+            </ul>
+            <button class="btn btn-ghost btn-sm program-cta" data-program="Endurance Engine">Learn more →</button>
+          </article>
+          <article class="program-card reveal" data-tilt>
+            <div class="program-thumb">
+              <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80" alt="Healthy nutrition" loading="lazy" width="600" height="400" />
+            </div>
+            <div class="program-icon">🍎</div>
+            <h3>Fuel Protocol</h3>
+            <p>Personalized nutrition coaching that fits real life — not crash diets.</p>
+            <ul>
+              <li>Macro plans</li>
+              <li>Weekly check-ins</li>
+              <li>Meal templates</li>
+            </ul>
+            <button class="btn btn-ghost btn-sm program-cta" data-program="Fuel Protocol">Learn more →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASS SCHEDULE -->
+    <section class="section schedule" id="schedule">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag reveal">Live Schedule</span>
+          <h2 class="section-title reveal">Book your next class</h2>
+          <p class="section-desc reveal">Filter by day, find your session, and reserve your spot in one click.</p>
+        </div>
+        <div class="schedule-controls reveal">
+          <div class="day-tabs" id="dayTabs" role="tablist">
+            <button class="day-tab active" data-day="mon" role="tab">Mon</button>
+            <button class="day-tab" data-day="tue" role="tab">Tue</button>
+            <button class="day-tab" data-day="wed" role="tab">Wed</button>
+            <button class="day-tab" data-day="thu" role="tab">Thu</button>
+            <button class="day-tab" data-day="fri" role="tab">Fri</button>
+            <button class="day-tab" data-day="sat" role="tab">Sat</button>
+            <button class="day-tab" data-day="sun" role="tab">Sun</button>
+          </div>
+          <div class="schedule-filter">
+            <select id="classFilter" aria-label="Filter by class type">
+              <option value="all">All classes</option>
+              <option value="strength">Strength</option>
+              <option value="hiit">HIIT</option>
+              <option value="combat">Combat</option>
+              <option value="yoga">Yoga</option>
+              <option value="cardio">Cardio</option>
+            </select>
+          </div>
+        </div>
+        <div class="class-list" id="classList"></div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section class="section trainers" id="trainers">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag reveal">Coaches</span>
+          <h2 class="section-title reveal">Train with the best</h2>
+          <p class="section-desc reveal">Certified, battle-tested, and obsessed with your progress.</p>
+        </div>
+        <div class="trainers-grid">
+          <article class="trainer-card reveal" data-tilt>
+            <div class="trainer-photo" style="--hue: 0">
+              <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?auto=format&fit=crop&w=600&q=80" alt="Marcus Kane, head strength coach" loading="lazy" width="600" height="600" />
+              <span class="trainer-emoji">🏋️‍♂️</span>
+              <div class="trainer-overlay">
+                <button class="btn btn-primary btn-sm book-trainer" data-trainer="Marcus Kane">Book session</button>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Marcus Kane</h3>
+              <span class="trainer-role">Head Strength Coach</span>
+              <div class="trainer-tags"><span>Powerlifting</span><span>Hypertrophy</span></div>
+              <div class="trainer-rating">★★★★★ <em>4.9</em> · 320 reviews</div>
+            </div>
+          </article>
+          <article class="trainer-card reveal" data-tilt>
+            <div class="trainer-photo" style="--hue: 200">
+              <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=600&q=80" alt="Sofia Reyes, combat coach" loading="lazy" width="600" height="600" />
+              <span class="trainer-emoji">🥊</span>
+              <div class="trainer-overlay">
+                <button class="btn btn-primary btn-sm book-trainer" data-trainer="Sofia Reyes">Book session</button>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Sofia Reyes</h3>
+              <span class="trainer-role">Combat & Conditioning</span>
+              <div class="trainer-tags"><span>Boxing</span><span>HIIT</span></div>
+              <div class="trainer-rating">★★★★★ <em>5.0</em> · 210 reviews</div>
+            </div>
+          </article>
+          <article class="trainer-card reveal" data-tilt>
+            <div class="trainer-photo" style="--hue: 140">
+              <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80" alt="Aisha Okonkwo, yoga lead" loading="lazy" width="600" height="600" />
+              <span class="trainer-emoji">🧘‍♀️</span>
+              <div class="trainer-overlay">
+                <button class="btn btn-primary btn-sm book-trainer" data-trainer="Aisha Okonkwo">Book session</button>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Aisha Okonkwo</h3>
+              <span class="trainer-role">Mobility & Yoga Lead</span>
+              <div class="trainer-tags"><span>Yoga</span><span>Recovery</span></div>
+              <div class="trainer-rating">★★★★★ <em>4.8</em> · 185 reviews</div>
+            </div>
+          </article>
+          <article class="trainer-card reveal" data-tilt>
+            <div class="trainer-photo" style="--hue: 40">
+              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=600&q=80" alt="Jordan Lee, endurance specialist" loading="lazy" width="600" height="600" />
+              <span class="trainer-emoji">🏃‍♂️</span>
+              <div class="trainer-overlay">
+                <button class="btn btn-primary btn-sm book-trainer" data-trainer="Jordan Lee">Book session</button>
+              </div>
+            </div>
+            <div class="trainer-info">
+              <h3>Jordan Lee</h3>
+              <span class="trainer-role">Endurance Specialist</span>
+              <div class="trainer-tags"><span>Running</span><span>Rowing</span></div>
+              <div class="trainer-rating">★★★★★ <em>4.9</em> · 156 reviews</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRANSFORMATION / BEFORE AFTER -->
+    <section class="section transform" id="transform">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag reveal">Transformations</span>
+          <h2 class="section-title reveal">Real people. Real results.</h2>
+        </div>
+        <div class="ba-wrapper reveal">
+          <div class="ba-slider" id="baSlider">
+            <div class="ba-before">
+              <div class="ba-label">Before</div>
+              <div class="ba-placeholder before-ph">
+                <img src="https://images.unsplash.com/photo-1434682881908-b43d0467b798?auto=format&fit=crop&w=1200&q=80" alt="Starting fitness journey" width="1200" height="800" />
+                <span>Week 0</span>
+                <p>Starting point</p>
+              </div>
+            </div>
+            <div class="ba-after" id="baAfter">
+              <div class="ba-label">After</div>
+              <div class="ba-placeholder after-ph">
+                <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1200&q=80" alt="After 16 weeks at APEX" width="1200" height="800" />
+                <span>Week 16</span>
+                <p>APEX member</p>
+              </div>
+            </div>
+            <div class="ba-handle" id="baHandle">
+              <div class="ba-handle-line"></div>
+              <div class="ba-handle-btn">⟷</div>
+            </div>
+          </div>
+          <div class="ba-meta">
+            <h3>Alex Rivera — 16 weeks</h3>
+            <p>Lost 18kg · Gained muscle · Ran first 10K</p>
+            <blockquote>"I didn't need motivation — I needed a system. APEX gave me both."</blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag reveal">Membership</span>
+          <h2 class="section-title reveal">Invest in yourself</h2>
+          <p class="section-desc reveal">Cancel anytime. No lock-ins. Results guaranteed or we extend free.</p>
+        </div>
+        <div class="billing-toggle reveal">
+          <span class="billing-label" id="labelMonthly">Monthly</span>
+          <button class="toggle" id="billingToggle" aria-label="Toggle yearly billing" aria-pressed="false">
+            <span class="toggle-knob"></span>
+          </button>
+          <span class="billing-label" id="labelYearly">Yearly <em>Save 20%</em></span>
+        </div>
+        <div class="pricing-grid">
+          <article class="price-card reveal">
+            <h3>Starter</h3>
+            <p class="price-desc">Perfect for getting started</p>
+            <div class="price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="39" data-yearly="31">39</span>
+              <span class="period">/mo</span>
+            </div>
+            <ul class="price-features">
+              <li>✓ Full gym access</li>
+              <li>✓ 4 group classes / mo</li>
+              <li>✓ Locker room & showers</li>
+              <li>✓ Mobile app</li>
+              <li class="muted">✗ Personal training</li>
+              <li class="muted">✗ Recovery suite</li>
+            </ul>
+            <a href="checkout.html?plan=Starter&price=39" class="btn btn-outline join-plan" data-plan="Starter" data-price="39">Choose Starter</a>
+          </article>
+          <article class="price-card popular reveal">
+            <div class="price-badge">Best Value</div>
+            <h3>Athlete</h3>
+            <p class="price-desc">For serious progress</p>
+            <div class="price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="79" data-yearly="63">79</span>
+              <span class="period">/mo</span>
+            </div>
+            <ul class="price-features">
+              <li>✓ Unlimited gym access</li>
+              <li>✓ Unlimited classes</li>
+              <li>✓ 2 PT sessions / mo</li>
+              <li>✓ Recovery suite access</li>
+              <li>✓ Nutrition basics plan</li>
+              <li>✓ Guest passes (2/mo)</li>
+            </ul>
+            <a href="checkout.html?plan=Athlete&price=79" class="btn btn-primary join-plan" data-plan="Athlete" data-price="79">Choose Athlete</a>
+          </article>
+          <article class="price-card reveal">
+            <h3>Elite</h3>
+            <p class="price-desc">White-glove coaching</p>
+            <div class="price">
+              <span class="currency">$</span>
+              <span class="amount" data-monthly="149" data-yearly="119">149</span>
+              <span class="period">/mo</span>
+            </div>
+            <ul class="price-features">
+              <li>✓ Everything in Athlete</li>
+              <li>✓ Weekly 1:1 coaching</li>
+              <li>✓ Custom meal plans</li>
+              <li>✓ Body composition scans</li>
+              <li>✓ Priority class booking</li>
+              <li>✓ Unlimited guests</li>
+            </ul>
+            <a href="checkout.html?plan=Elite&price=149" class="btn btn-outline join-plan" data-plan="Elite" data-price="149">Choose Elite</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TOOLS -->
+    <section class="section tools" id="tools">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag reveal">Interactive Tools</span>
+          <h2 class="section-title reveal">Know your numbers</h2>
+          <p class="section-desc reveal">BMI, calorie targets, and a quick fitness quiz — free for everyone.</p>
+        </div>
+        <div class="tools-grid">
+          <!-- BMI -->
+          <div class="tool-card reveal">
+            <h3>BMI Calculator</h3>
+            <div class="unit-toggle">
+              <button class="unit-btn active" data-unit="metric">Metric</button>
+              <button class="unit-btn" data-unit="imperial">Imperial</button>
+            </div>
+            <form id="bmiForm" class="tool-form">
+              <div class="form-row metric-fields">
+                <label>
+                  Height (cm)
+                  <input type="number" id="bmiHeight" min="100" max="250" value="175" required />
+                </label>
+                <label>
+                  Weight (kg)
+                  <input type="number" id="bmiWeight" min="30" max="300" value="75" required />
+                </label>
+              </div>
+              <div class="form-row imperial-fields" hidden>
+                <label>
+                  Height (ft)
+                  <input type="number" id="bmiFt" min="3" max="8" value="5" />
+                </label>
+                <label>
+                  Height (in)
+                  <input type="number" id="bmiIn" min="0" max="11" value="9" />
+                </label>
+                <label>
+                  Weight (lbs)
+                  <input type="number" id="bmiLbs" min="60" max="600" value="165" />
+                </label>
+              </div>
+              <button type="submit" class="btn btn-primary">Calculate BMI</button>
+            </form>
+            <div class="bmi-result" id="bmiResult" hidden>
+              <div class="bmi-value" id="bmiValue">0</div>
+              <div class="bmi-category" id="bmiCategory">—</div>
+              <div class="bmi-bar">
+                <div class="bmi-bar-fill" id="bmiBarFill"></div>
+                <div class="bmi-marker" id="bmiMarker"></div>
+              </div>
+              <div class="bmi-scale">
+                <span>Under</span><span>Normal</span><span>Over</span><span>Obese</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Calorie estimator -->
+          <div class="tool-card reveal">
+            <h3>Daily Calorie Target</h3>
+            <form id="calorieForm" class="tool-form">
+              <div class="form-row">
+                <label>
+                  Age
+                  <input type="number" id="calAge" min="15" max="90" value="28" required />
+                </label>
+                <label>
+                  Gender
+                  <select id="calGender">
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                  </select>
+                </label>
+              </div>
+              <div class="form-row">
+                <label>
+                  Weight (kg)
+                  <input type="number" id="calWeight" min="30" max="300" value="75" required />
+                </label>
+                <label>
+                  Height (cm)
+                  <input type="number" id="calHeight" min="100" max="250" value="175" required />
+                </label>
+              </div>
+              <label>
+                Activity level
+                <select id="calActivity">
+                  <option value="1.2">Sedentary</option>
+                  <option value="1.375">Light (1–3 days)</option>
+                  <option value="1.55" selected>Moderate (3–5 days)</option>
+                  <option value="1.725">Active (6–7 days)</option>
+                  <option value="1.9">Athlete (2x/day)</option>
+                </select>
+              </label>
+              <label>
+                Goal
+                <select id="calGoal">
+                  <option value="lose">Lose fat (−20%)</option>
+                  <option value="maintain" selected>Maintain</option>
+                  <option value="gain">Build muscle (+15%)</option>
+                </select>
+              </label>
+              <button type="submit" class="btn btn-primary">Get Target</button>
+            </form>
+            <div class="calorie-result" id="calorieResult" hidden>
+              <div class="cal-main">
+                <span class="cal-num" id="calNum">0</span>
+                <span class="cal-unit">kcal / day</span>
+              </div>
+              <div class="cal-macros" id="calMacros"></div>
+            </div>
+          </div>
+
+          <!-- Quiz -->
+          <div class="tool-card tool-card-wide reveal">
+            <h3>Find your program</h3>
+            <p class="quiz-intro" id="quizIntro">Answer 4 quick questions — we'll recommend your ideal APEX path.</p>
+            <div class="quiz" id="quiz">
+              <div class="quiz-progress">
+                <div class="quiz-progress-fill" id="quizProgress"></div>
+              </div>
+              <div class="quiz-step" data-step="0">
+                <p class="quiz-q">What's your main goal?</p>
+                <div class="quiz-options">
+                  <button type="button" data-score="strength">Build muscle & strength</button>
+                  <button type="button" data-score="hiit">Lose fat & get lean</button>
+                  <button type="button" data-score="endurance">Improve endurance</button>
+                  <button type="button" data-score="yoga">Flexibility & stress relief</button>
+                </div>
+              </div>
+              <div class="quiz-step" data-step="1" hidden>
+                <p class="quiz-q">How many days can you train?</p>
+                <div class="quiz-options">
+                  <button type="button" data-score="yoga">1–2 days</button>
+                  <button type="button" data-score="hiit">3–4 days</button>
+                  <button type="button" data-score="strength">5–6 days</button>
+                  <button type="button" data-score="endurance">Every day</button>
+                </div>
+              </div>
+              <div class="quiz-step" data-step="2" hidden>
+                <p class="quiz-q">Preferred training style?</p>
+                <div class="quiz-options">
+                  <button type="button" data-score="strength">Heavy lifts, progressive</button>
+                  <button type="button" data-score="hiit">High intensity, short sessions</button>
+                  <button type="button" data-score="combat">Combat / martial arts</button>
+                  <button type="button" data-score="yoga">Mind-body & recovery</button>
+                </div>
+              </div>
+              <div class="quiz-step" data-step="3" hidden>
+                <p class="quiz-q">Experience level?</p>
+                <div class="quiz-options">
+                  <button type="button" data-score="yoga">Beginner</button>
+                  <button type="button" data-score="hiit">Some experience</button>
+                  <button type="button" data-score="strength">Intermediate</button>
+                  <button type="button" data-score="endurance">Advanced athlete</button>
+                </div>
+              </div>
+              <div class="quiz-result" id="quizResult" hidden>
+                <div class="quiz-result-icon" id="quizIcon">⚡</div>
+                <h4 id="quizTitle">Your match</h4>
+                <p id="quizDesc"></p>
+                <div class="quiz-actions">
+                  <a href="#schedule" class="btn btn-primary btn-sm">View classes</a>
+                  <button type="button" class="btn btn-ghost btn-sm" id="quizRestart">Retake quiz</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-tag reveal">Community</span>
+          <h2 class="section-title reveal">Loved by members</h2>
+        </div>
+        <div class="testimonial-carousel reveal">
+          <button class="carousel-btn prev" id="testiPrev" aria-label="Previous">‹</button>
+          <div class="testimonial-track-wrap">
+            <div class="testimonial-track" id="testiTrack">
+              <blockquote class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"APEX completely rewired how I train. The coaches actually care, and the community is unreal. Down 12kg and stronger than ever."</p>
+                <footer>
+                  <div class="t-avatar" style="--h: 10">PR</div>
+                  <div><strong>Priya R.</strong><span>Athlete member · 8 months</span></div>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"I've been to 5 gyms in this city. Nothing compares. Classes are packed with energy, equipment is always free, and the app booking is seamless."</p>
+                <footer>
+                  <div class="t-avatar" style="--h: 200">DK</div>
+                  <div><strong>David K.</strong><span>Elite member · 1 year</span></div>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"As a beginner I was nervous. Aisha's mobility classes and Marcus's form checks made me feel safe and capable from day one."</p>
+                <footer>
+                  <div class="t-avatar" style="--h: 140">LM</div>
+                  <div><strong>Lena M.</strong><span>Starter member · 4 months</span></div>
+                </footer>
+              </blockquote>
+              <blockquote class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Combat Lab with Sofia is addictive. Best stress relief and cardio combo I've found. Worth every cent of the Athlete plan."</p>
+                <footer>
+                  <div class="t-avatar" style="--h: 40">TJ</div>
+                  <div><strong>Tom J.</strong><span>Athlete member · 6 months</span></div>
+                </footer>
+              </blockquote>
+            </div>
+          </div>
+          <button class="carousel-btn next" id="testiNext" aria-label="Next">›</button>
+          <div class="carousel-dots" id="testiDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="faq">
+      <div class="container narrow">
+        <div class="section-header center">
+          <span class="section-tag reveal">FAQ</span>
+          <h2 class="section-title reveal">Questions, answered</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item reveal">
+            <summary>Do I need experience to join?</summary>
+            <p>Not at all. We have beginner-friendly classes, orientation sessions, and coaches who meet you where you are.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Can I freeze or cancel my membership?</summary>
+            <p>Yes. Freeze for up to 3 months per year, or cancel anytime with 7 days' notice — no hidden fees.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What's included in the free trial?</summary>
+            <p>7 full days of gym access, unlimited group classes, and one complimentary PT assessment.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>Are classes included in every plan?</summary>
+            <p>Starter includes 4 classes per month. Athlete and Elite include unlimited classes across all programs.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary>What are your hours?</summary>
+            <p>The main floor is open 24/7 for members. Staffed hours are 5am–11pm weekdays and 7am–9pm weekends. Recovery suite follows staffed hours.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT / CTA -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-tag reveal">Get started</span>
+            <h2 class="section-title reveal">Ready to level up?</h2>
+            <p class="section-desc reveal">Book a free tour, ask a question, or claim your 7-day trial. We'll reply within a few hours.</p>
+            <ul class="contact-details reveal">
+              <li>
+                <span class="cd-icon">📍</span>
+                <div><strong>Visit</strong><span>120 Iron Way, Downtown · Open 24/7</span></div>
+              </li>
+              <li>
+                <span class="cd-icon">📞</span>
+                <div><strong>Call</strong><span>+1 (555) 019-APEX</span></div>
+              </li>
+              <li>
+                <span class="cd-icon">✉️</span>
+                <div><strong>Email</strong><span>hello@apexfitness.com</span></div>
+              </li>
+            </ul>
+            <div class="socials reveal">
+              <a href="#" aria-label="Instagram">IG</a>
+              <a href="#" aria-label="TikTok">TT</a>
+              <a href="#" aria-label="YouTube">YT</a>
+              <a href="#" aria-label="X">X</a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <label>Name<input type="text" name="name" required placeholder="Your name" /></label>
+              <label>Email<input type="email" name="email" required placeholder="you@email.com" /></label>
+            </div>
+            <label>Interest
+              <select name="interest">
+                <option>Free 7-day trial</option>
+                <option>Gym tour</option>
+                <option>Personal training</option>
+                <option>Corporate membership</option>
+                <option>Other</option>
+              </select>
+            </label>
+            <label>Message
+              <textarea name="message" rows="4" placeholder="Tell us your goals..."></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary btn-lg">Send message</button>
+            <p class="form-note">By submitting you agree to our privacy policy. No spam, ever.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-mark">⚡</span><span class="logo-text">APEX</span></a>
+        <p>Forge your peak. Train with purpose. Live stronger.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <a href="#programs">Programs</a>
+        <a href="#schedule">Classes</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#pricing">Pricing</a>
+        <a href="blog/">Blog</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html">Member Login</a>
+        <a href="dashboard/">Dashboard</a>
+      </div>
+      <div class="footer-newsletter">
+        <h4>Stay sharp</h4>
+        <p>Weekly tips, challenges & member stories.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" placeholder="Email address" required />
+          <button type="submit" class="btn btn-primary btn-sm">Join</button>
+        </form>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span>© 2026 APEX Fitness. All rights reserved.</span>
+      <span>Built for champions.</span>
+    </div>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal-overlay" id="modal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" hidden></div>
+
+  <!-- Floating CTA -->
+  <a href="#pricing" class="float-cta" id="floatCta">
+    <span>🔥</span> Claim free trial
+  </a>
+
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

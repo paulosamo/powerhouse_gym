@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Macros made simple | APEX Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <header class="header scrolled">
+    <nav class="nav container">
+      <a href="../index.html" class="logo"><span class="logo-mark">⚡</span><span class="logo-text">APEX</span></a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost btn-sm">All posts</a>
+        <a href="../login.html" class="btn btn-ghost btn-sm" id="navAuthLink">Login</a>
+        <a href="../checkout.html?plan=Athlete&price=79" class="btn btn-primary btn-sm">Join Now</a>
+      </div>
+    </nav>
+  </header>
+  <main class="page-main">
+    <article class="container article-wrap">
+      <div class="breadcrumb"><a href="../index.html">Home</a> · <a href="index.html">Blog</a> · <span>Nutrition</span></div>
+      <div class="blog-meta"><span class="blog-tag">Nutrition</span><span>Fuel Protocol team</span><span>Feb 22, 2026</span><span>7 min read</span></div>
+      <h1 class="page-title">Macros made simple: fuel for your goals</h1>
+      <p class="page-lead">You don’t need a perfect diet. You need a repeatable one. Here’s the APEX template.</p>
+      <div class="article-hero-img">
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=1400&q=80" alt="Balanced healthy meal" width="1400" height="600" />
+      </div>
+      <div class="article-body">
+        <p>Calories set the direction (lose, maintain, gain). Macros shape how you feel and perform while you get there. Start with protein — everything else gets easier.</p>
+        <h2>Step 1: Protein anchor</h2>
+        <p>Aim for <strong>1.6–2.2g per kg</strong> of bodyweight. A 75kg member lands around 120–165g/day. Split across 3–4 meals so you’re not force-feeding chicken at 10pm.</p>
+        <h2>Step 2: Carbs around training</h2>
+        <p>Put most carbs before and after hard sessions. Rice, potatoes, fruit, oats — pick foods you’ll actually eat. Low-carb every day is optional, not mandatory.</p>
+        <h2>Step 3: Fats for hormones &amp; satiety</h2>
+        <p>Olive oil, eggs, avocado, nuts. Don’t fear them; just measure the calorie-dense stuff once so you know what a “handful” really is.</p>
+        <blockquote>Consistency beats clean eating. A good plan you follow beats a perfect plan you quit.</blockquote>
+        <h3>Example day (maintenance ~2,400 kcal)</h3>
+        <ul>
+          <li>Breakfast: eggs, oats, berries</li>
+          <li>Lunch: chicken, rice, vegetables</li>
+          <li>Snack: Greek yogurt + fruit</li>
+          <li>Dinner: salmon, potatoes, salad</li>
+        </ul>
+        <p>Use the calorie calculator on our Tools section for a personal starting target, then adjust every 2 weeks based on scale trends and energy.</p>
+      </div>
+      <div class="article-cta">
+        <h3>Want a custom plan?</h3>
+        <p>Fuel Protocol coaching is included with Elite membership.</p>
+        <a href="../checkout.html?plan=Elite&price=149" class="btn btn-primary">Go Elite</a>
+      </div>
+      <div class="related-posts">
+        <a href="hiit-guide.html" class="related-card">
+          <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=500&q=80" alt="" />
+          <div><h4>HIIT without burnout</h4></div>
+        </a>
+        <a href="recovery-sleep.html" class="related-card">
+          <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=500&q=80" alt="" />
+          <div><h4>Recovery stack</h4></div>
+        </a>
+      </div>
+    </article>
+  </main>
+  <script src="../js/auth.js"></script>
+  <script>
+    const link = document.getElementById("navAuthLink");
+    if (link && ApexAuth.isLoggedIn()) { link.textContent = "Dashboard"; link.href = "../dashboard/"; }
+  </script>
+</body>
+</html>

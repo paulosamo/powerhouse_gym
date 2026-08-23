@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HIIT that actually works | APEX Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <header class="header scrolled">
+    <nav class="nav container">
+      <a href="../index.html" class="logo"><span class="logo-mark">⚡</span><span class="logo-text">APEX</span></a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost btn-sm">All posts</a>
+        <a href="../login.html" class="btn btn-ghost btn-sm" id="navAuthLink">Login</a>
+        <a href="../checkout.html?plan=Athlete&price=79" class="btn btn-primary btn-sm">Join Now</a>
+      </div>
+    </nav>
+  </header>
+  <main class="page-main">
+    <article class="container article-wrap">
+      <div class="breadcrumb"><a href="../index.html">Home</a> · <a href="index.html">Blog</a> · <span>HIIT</span></div>
+      <div class="blog-meta"><span class="blog-tag">HIIT</span><span>Sofia Reyes</span><span>Mar 4, 2026</span><span>6 min read</span></div>
+      <h1 class="page-title">HIIT that actually works (without burnout)</h1>
+      <p class="page-lead">High intensity is a tool — not a lifestyle of daily red-line sessions. Here’s how we program Inferno at APEX.</p>
+      <div class="article-hero-img">
+        <img src="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?auto=format&fit=crop&w=1400&q=80" alt="Athletes in a HIIT class" width="1400" height="600" />
+      </div>
+      <div class="article-body">
+        <p>Most people “do HIIT” by going hard until they collapse, five days a week. That works for about three weeks — then sleep tanks, motivation dies, and joints start complaining.</p>
+        <h2>The rule of 2–3</h2>
+        <p>True high-intensity intervals (near max effort) belong in your week <strong>2–3 times max</strong>. Everything else can be zone 2, strength, or mobility.</p>
+        <h2>Work:rest that matches the goal</h2>
+        <ul>
+          <li><strong>Power / alactic:</strong> 10s on · 50s off · short sets</li>
+          <li><strong>Glycolytic burn:</strong> 30s on · 30–60s off</li>
+          <li><strong>Conditioning:</strong> 40s on · 20s off (use sparingly)</li>
+        </ul>
+        <h2>Heart rate is your coach</h2>
+        <p>In Inferno classes we coach by feel and zones. If you can’t speak a few words at the end of a round, you might be redlining too early. Save that for the last 2 intervals.</p>
+        <blockquote>Intensity without recovery is just expensive fatigue.</blockquote>
+        <h3>Sample 20-minute finisher</h3>
+        <ol>
+          <li>3 min easy bike / row warm-up</li>
+          <li>8 rounds: 30s hard · 45s easy</li>
+          <li>2 min cool-down + nasal breathing</li>
+        </ol>
+        <p>Pair HIIT with strength days, not the day before a heavy squat PR. Your nervous system will thank you.</p>
+      </div>
+      <div class="article-cta">
+        <h3>Try HIIT Inferno</h3>
+        <p>Unlimited classes on Athlete &amp; Elite. Book from the live schedule.</p>
+        <a href="../index.html#schedule" class="btn btn-primary">View schedule</a>
+      </div>
+      <div class="related-posts">
+        <a href="strength-basics.html" class="related-card">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=500&q=80" alt="" />
+          <div><h4>5 lifts for beginners</h4></div>
+        </a>
+        <a href="nutrition-macros.html" class="related-card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=500&q=80" alt="" />
+          <div><h4>Macros made simple</h4></div>
+        </a>
+      </div>
+    </article>
+  </main>
+  <script src="../js/auth.js"></script>
+  <script>
+    const link = document.getElementById("navAuthLink");
+    if (link && ApexAuth.isLoggedIn()) { link.textContent = "Dashboard"; link.href = "../dashboard/"; }
+  </script>
+</body>
+</html>

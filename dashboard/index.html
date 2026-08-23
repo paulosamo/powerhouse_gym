@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Member Dashboard | APEX Fitness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <div class="dash-shell">
+    <aside class="dash-sidebar" id="dashSidebar">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">APEX</span>
+      </a>
+      <nav class="dash-nav">
+        <a href="#" class="active" data-panel="panelOverview">📊 Overview</a>
+        <a href="#" data-panel="panelBookings">📅 Bookings</a>
+        <a href="#" data-panel="panelProgress">📈 Progress</a>
+        <a href="#" data-panel="panelMembership">💳 Membership</a>
+        <a href="#" data-panel="panelProfile">👤 Profile</a>
+        <a href="../index.html#schedule">🏋️ Book class</a>
+        <a href="../blog/">📝 Blog</a>
+        <a href="../index.html">🏠 Website</a>
+        <a href="#" id="logoutBtn">🚪 Log out</a>
+      </nav>
+      <div class="dash-user-mini">
+        <div class="dash-avatar" id="dashAvatar">AP</div>
+        <div>
+          <strong id="dashName">Member</strong>
+          <span id="dashPlan">Plan</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="dash-main">
+      <div class="dash-topbar">
+        <div>
+          <h1 id="pageTitle">Overview</h1>
+          <p>Welcome back, <span id="greetName">champion</span> 👋</p>
+        </div>
+        <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+          <button type="button" class="btn btn-primary btn-sm" id="quickBook">+ Quick book HIIT</button>
+          <a href="../checkout.html?plan=Elite&price=149" class="btn btn-outline btn-sm">Upgrade</a>
+        </div>
+      </div>
+
+      <!-- Overview -->
+      <section class="dash-section" id="panelOverview">
+        <div class="dash-stats">
+          <div class="dash-stat"><span>Workouts</span><strong id="statWorkouts">0</strong></div>
+          <div class="dash-stat"><span>Day streak</span><strong id="statStreak">0</strong><em> 🔥</em></div>
+          <div class="dash-stat"><span>PRs hit</span><strong id="statPrs">0</strong></div>
+          <div class="dash-stat"><span>Classes</span><strong id="statClasses">0</strong></div>
+        </div>
+
+        <div class="member-card">
+          <div class="plan-name" id="memberCardPlan">ATHLETE</div>
+          <div class="member-name" id="memberCardName">Member</div>
+          <div class="member-meta" id="memberCardMeta">—</div>
+        </div>
+
+        <div class="dash-grid">
+          <div class="dash-panel">
+            <h2>Upcoming bookings <a href="#" data-panel="panelBookings">View all</a></h2>
+            <div id="bookingList"></div>
+          </div>
+          <div class="dash-panel">
+            <h2>Weekly volume</h2>
+            <div class="chart-bars" aria-hidden="true">
+              <div class="chart-bar" data-h="45" style="height:0"><span>M</span></div>
+              <div class="chart-bar" data-h="70" style="height:0"><span>T</span></div>
+              <div class="chart-bar" data-h="55" style="height:0"><span>W</span></div>
+              <div class="chart-bar" data-h="90" style="height:0"><span>T</span></div>
+              <div class="chart-bar" data-h="40" style="height:0"><span>F</span></div>
+              <div class="chart-bar" data-h="75" style="height:0"><span>S</span></div>
+              <div class="chart-bar" data-h="30" style="height:0"><span>S</span></div>
+            </div>
+            <p style="margin-top:1.75rem;font-size:0.85rem;color:var(--text-dim);text-align:center">
+              Training load this week (demo data)
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bookings -->
+      <section class="dash-section" id="panelBookings" hidden>
+        <div class="dash-panel full">
+          <h2>All bookings</h2>
+          <div id="bookingListFull">
+            <p class="dash-empty">Your bookings appear on Overview. Book more from the <a href="../index.html#schedule" style="color:var(--primary)">class schedule</a>.</p>
+          </div>
+          <div style="margin-top:1rem;display:flex;gap:0.5rem;flex-wrap:wrap">
+            <a href="../index.html#schedule" class="btn btn-primary btn-sm">Browse classes</a>
+            <a href="../index.html#trainers" class="btn btn-outline btn-sm">Book a trainer</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Progress -->
+      <section class="dash-section" id="panelProgress" hidden>
+        <div class="dash-grid">
+          <div class="dash-panel">
+            <h2>Goal progress</h2>
+            <div class="progress-bars">
+              <div class="progress-item">
+                <label>Strength block <em>72%</em></label>
+                <div class="progress-track"><div class="progress-fill" style="width:72%"></div></div>
+              </div>
+              <div class="progress-item">
+                <label>Body composition <em>48%</em></label>
+                <div class="progress-track"><div class="progress-fill" style="width:48%"></div></div>
+              </div>
+              <div class="progress-item">
+                <label>Mobility score <em>85%</em></label>
+                <div class="progress-track"><div class="progress-fill" style="width:85%"></div></div>
+              </div>
+              <div class="progress-item">
+                <label>Consistency <em>91%</em></label>
+                <div class="progress-track"><div class="progress-fill" style="width:91%"></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="dash-panel">
+            <h2>Recent PRs</h2>
+            <div class="booking-row"><div><strong>Back squat</strong><span>140 kg · 2 weeks ago</span></div><span class="badge">+5kg</span></div>
+            <div class="booking-row"><div><strong>Deadlift</strong><span>180 kg · 3 weeks ago</span></div><span class="badge">+10kg</span></div>
+            <div class="booking-row"><div><strong>5K run</strong><span>24:12 · last month</span></div><span class="badge">−0:48</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Membership -->
+      <section class="dash-section" id="panelMembership" hidden>
+        <div class="dash-grid">
+          <div class="dash-panel">
+            <h2>Current plan</h2>
+            <div class="member-card">
+              <div class="plan-name" id="memberCardPlan2">PLAN</div>
+              <div class="member-name">Active membership</div>
+              <div class="member-meta" id="lastPayment">7-day trial eligible · Cancel anytime</div>
+            </div>
+            <div style="display:flex;gap:0.5rem;flex-wrap:wrap">
+              <a href="../checkout.html?plan=Athlete&price=79" class="btn btn-outline btn-sm">Athlete $79</a>
+              <a href="../checkout.html?plan=Elite&price=149" class="btn btn-primary btn-sm">Elite $149</a>
+              <a href="../checkout.html?plan=Starter&price=39" class="btn btn-ghost btn-sm">Starter $39</a>
+            </div>
+          </div>
+          <div class="dash-panel">
+            <h2>Billing</h2>
+            <div class="booking-row"><div><strong>Status</strong><span>Trial / Active (demo)</span></div><span class="badge">OK</span></div>
+            <div class="booking-row"><div><strong>Payment method</strong><span>Card ending ···· 4242</span></div></div>
+            <div class="booking-row"><div><strong>Next invoice</strong><span>After trial ends</span></div></div>
+            <p style="margin-top:1rem;font-size:0.85rem;color:var(--text-dim)">
+              Demo mode: no real charges. Connect Stripe keys in production for live payments.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Profile -->
+      <section class="dash-section" id="panelProfile" hidden>
+        <div class="dash-panel">
+          <h2>Profile settings</h2>
+          <form class="profile-form" id="profileForm">
+            <label>Full name
+              <input type="text" name="name" required />
+            </label>
+            <label>Email
+              <input type="email" name="email" readonly style="opacity:0.7" />
+            </label>
+            <label>Phone
+              <input type="tel" name="phone" placeholder="+1 …" />
+            </label>
+            <label class="full">Goals
+              <textarea name="goals" rows="3" placeholder="What are you training for?"></textarea>
+            </label>
+            <div class="full">
+              <button type="submit" class="btn btn-primary">Save changes</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <button type="button" class="dash-mobile-toggle" id="dashMenuBtn" aria-label="Menu">☰</button>
+
+  <script src="../js/auth.js"></script>
+  <script src="../js/dashboard.js"></script>
+  <script>
+    // Sync plan label on membership panel
+    document.addEventListener("DOMContentLoaded", () => {
+      const u = ApexAuth.getUser();
+      if (u) {
+        const el = document.getElementById("memberCardPlan2");
+        if (el) el.textContent = (u.plan || "").toUpperCase();
+      }
+    });
+  </script>
+</body>
+</html>

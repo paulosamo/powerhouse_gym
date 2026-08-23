@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The recovery stack | APEX Blog</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/styles.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <header class="header scrolled">
+    <nav class="nav container">
+      <a href="../index.html" class="logo"><span class="logo-mark">⚡</span><span class="logo-text">APEX</span></a>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-ghost btn-sm">All posts</a>
+        <a href="../login.html" class="btn btn-ghost btn-sm" id="navAuthLink">Login</a>
+        <a href="../checkout.html?plan=Athlete&price=79" class="btn btn-primary btn-sm">Join Now</a>
+      </div>
+    </nav>
+  </header>
+  <main class="page-main">
+    <article class="container article-wrap">
+      <div class="breadcrumb"><a href="../index.html">Home</a> · <a href="index.html">Blog</a> · <span>Recovery</span></div>
+      <div class="blog-meta"><span class="blog-tag">Recovery</span><span>Aisha Okonkwo</span><span>Feb 10, 2026</span><span>5 min read</span></div>
+      <h1 class="page-title">Sleep, sauna, and mobility: the recovery stack</h1>
+      <p class="page-lead">Training is the stimulus. Recovery is where the adaptation happens. Here’s the stack we teach every member.</p>
+      <div class="article-hero-img">
+        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1400&q=80" alt="Yoga and mobility practice" width="1400" height="600" />
+      </div>
+      <div class="article-body">
+        <p>You can’t out-train a broken sleep schedule. Before ice baths and gadgets, we fix the basics — then layer on the suite tools that make recovery enjoyable.</p>
+        <h2>Pillar 1: Sleep</h2>
+        <p>Target 7–9 hours. Same wake time (±30 min), even on weekends. Dim lights 60 minutes before bed. If you train late, use a longer cool-down and skip the pre-bed phone scroll.</p>
+        <h2>Pillar 2: Heat &amp; breath</h2>
+        <p>10–15 minutes in the sauna post-session (when approved for your health) can support relaxation and perceived recovery. Pair with slow nasal breathing: 4 seconds in, 6 out.</p>
+        <h2>Pillar 3: Mobility snacks</h2>
+        <p>Five minutes daily beats a heroic hour once a month. Hips, T-spine, and ankles cover most lifters and desk workers.</p>
+        <blockquote>Recovery isn’t passive. It’s a practice — short, consistent, non-negotiable.</blockquote>
+        <h3>APEX recovery checklist</h3>
+        <ul>
+          <li>Sleep window protected on calendar</li>
+          <li>One mobility flow after training (or morning)</li>
+          <li>Protein + carbs within a few hours of hard sessions</li>
+          <li>One full rest or active-recovery day per week</li>
+        </ul>
+        <p>Join Mobility &amp; Flow classes if you want coaching and community accountability. Your future PRs depend on it.</p>
+      </div>
+      <div class="article-cta">
+        <h3>Book a mobility class</h3>
+        <p>Morning and evening sessions every week.</p>
+        <a href="../index.html#schedule" class="btn btn-primary">See classes</a>
+      </div>
+      <div class="related-posts">
+        <a href="strength-basics.html" class="related-card">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?auto=format&fit=crop&w=500&q=80" alt="" />
+          <div><h4>5 beginner lifts</h4></div>
+        </a>
+        <a href="nutrition-macros.html" class="related-card">
+          <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=500&q=80" alt="" />
+          <div><h4>Macros made simple</h4></div>
+        </a>
+      </div>
+    </article>
+  </main>
+  <script src="../js/auth.js"></script>
+  <script>
+    const link = document.getElementById("navAuthLink");
+    if (link && ApexAuth.isLoggedIn()) { link.textContent = "Dashboard"; link.href = "../dashboard/"; }
+  </script>
+</body>
+</html>
