@@ -8,8 +8,8 @@
   // ---------- Data ----------
   const CLASS_SCHEDULE = {
     mon: [
-      { time: "06:00", name: "Sunrise Strength", coach: "John  Mwangi", type: "strength", spots: Available, capacity: 20 },
-      { time: "07:30", name: "HIIT Inferno", coach: "Ann Mungai", type: "Strength", spots: 3, capacity: 18 },
+      { time: "06:00", name: "Sunrise Strength", coach: "John Mwangi", type: "strength", spots: 8, capacity: 20 },
+      { time: "07:30", name: "HIIT Inferno", coach: "Ann Mungai", type: "hiit", spots: 3, capacity: 18 },
       { time: "12:00", name: "Lunch Flow Yoga", coach: "Aisha Okonkwo", type: "yoga", spots: 12, capacity: 25 },
       { time: "17:30", name: "Combat Lab", coach: "Sofia Reyes", type: "combat", spots: 5, capacity: 16 },
       { time: "19:00", name: "Power Endurance", coach: "Jordan Lee", type: "cardio", spots: 10, capacity: 22 },
